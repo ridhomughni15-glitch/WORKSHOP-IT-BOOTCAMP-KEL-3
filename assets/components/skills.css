@@ -1,0 +1,60 @@
+.skills {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.skills h1 {
+    font-size: 40px;
+}
+
+.skills p {
+    font-size: 24px;
+}
+
+.card-skill {
+    width: 300px;
+    height: 300px;
+    background-color: #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+}
+
+.img-logo {
+    width: 150px;
+    height: 150px;
+}
+
+.card-skill h1 {
+    font-size: 25px;
+}
+
+.card-skill p {
+    font-size: 25px;
+}
+
+.container-content-skills {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.container-content-skills img {
+    height: 120px;
+    width: 120px;
+}
+
+.container-content-skills h3 {
+    font-size: 25px;
+}
